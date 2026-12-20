@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <!-- Mountain Logo in Green Theme (SVG Banner) -->
