@@ -1,24 +1,17 @@
 <div align="center">
+  <!-- Keep your existing <svg>...</svg> here, OR use the <img> tag from Step 2 -->
+  <img src="logo.svg" alt="CourseDetective Logo" width="100" />
 
-  <!-- Mountain Logo in Green Theme (SVG Banner) -->
-  <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="50" cy="50" r="46" fill="#2E7D32" />
-    <path d="M20 72 L45 32 L62 56 L72 42 L85 72 Z" fill="#FFFFFF" />
-    <path d="M45 32 L54 45 L47 45 L43 52 L37 45 Z" fill="#E8F5E9" />
-    <path d="M72 42 L77 52 L71 52 L67 48 Z" fill="#E8F5E9" />
-  </svg>
+  <h1>CourseDetective</h1>
 
-  # CourseDetective
-  
-  **Your Email Verification & Sign-Up are Complete!**
+  <p><strong>Your Email Verification &amp; Sign-Up are Complete!</strong></p>
 
-  ![Status](https://img.shields.io/badge/Account-Verified-2E7D32?style=for-the-badge&logo=checkmarx&logoColor=white)
-  ![macOS](https://img.shields.io/badge/macOS-Ready-1B5E20?style=for-the-badge&logo=apple&logoColor=white)
-  ![Windows](https://img.shields.io/badge/Windows-Ready-4CAF50?style=for-the-badge&logo=windows&logoColor=white)
-
+  <p>
+    <img src="https://img.shields.io/badge/Account-Verified-2E7D32?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Account Verified" />
+    <img src="https://img.shields.io/badge/macOS-Ready-1B5E20?style=for-the-badge&logo=apple&logoColor=white" alt="macOS Ready" />
+    <img src="https://img.shields.io/badge/Windows-Ready-4CAF50?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Ready" />
+  </p>
 </div>
-
----
 
 ## Welcome Aboard
 
